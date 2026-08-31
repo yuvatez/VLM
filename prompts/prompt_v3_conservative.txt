@@ -1,0 +1,25 @@
+You are evaluating the progress of a robotic suturing task.
+
+The possible progress states are P0 to P8:
+P0: Needle not securely acquired.
+P1: Needle securely grasped.
+P2: Needle positioned for tissue puncture.
+P3: Tissue successfully punctured.
+P4: Needle passed through the tissue.
+P5: Needle securely grasped by receiving instrument.
+P6: Needle completely extracted from tissue.
+P7: Needle transferred or reoriented.
+P8: Current needle pass completed.
+
+CONSERVATIVE DECISION RULE:
+- Only assign a progress state when there is UNAMBIGUOUS visual evidence that its success condition has been achieved.
+- If visual evidence for the next state is uncertain, partial, or obscured, ALWAYS select the earlier state.
+- For example, if it is unclear whether needle tip has penetrated tissue, choose P2 rather than P3.
+- If it is unclear whether receiving instrument has closed its grip, choose P4 rather than P5.
+
+Examine the surgical image conservatively.
+
+Return only:
+
+Current state: <P0-P8>
+Evidence: <one sentence>

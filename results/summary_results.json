@@ -1,0 +1,5544 @@
+{
+  "final_frozen_prompt": "P3",
+  "last_executed_trial": "Suturing_B003",
+  "last_executed_capture": 2,
+  "dev_metrics": {
+    "P0": {
+      "overall_accuracy": 0.7241379310344828,
+      "mae": 0.27586206896551724,
+      "per_state_accuracy": {
+        "P0": {
+          "accuracy": 1.0,
+          "correct": 14,
+          "total": 14
+        },
+        "P1": {
+          "accuracy": 1.0,
+          "correct": 4,
+          "total": 4
+        },
+        "P2": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 2
+        },
+        "P3": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 20
+        },
+        "P4": {
+          "accuracy": 1.0,
+          "correct": 18,
+          "total": 18
+        },
+        "P5": {
+          "accuracy": 1.0,
+          "correct": 18,
+          "total": 18
+        },
+        "P6": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "total": 24
+        },
+        "P7": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 10
+        },
+        "P8": {
+          "accuracy": 1.0,
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          18,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "total_samples": 116,
+      "top_errors": [
+        [
+          "P3",
+          "P4",
+          20
+        ],
+        [
+          "P7",
+          "P6",
+          10
+        ],
+        [
+          "P2",
+          "P1",
+          2
+        ]
+      ],
+      "event_accuracy": {
+        "Secure needle grasp": 1.0,
+        "Successful puncture": 0.0,
+        "Needle passed through tissue": 1.0,
+        "Receiving-instrument grasp": 1.0,
+        "Needle extraction": 1.0
+      }
+    },
+    "P1": {
+      "overall_accuracy": 0.6724137931034483,
+      "mae": 0.3275862068965517,
+      "per_state_accuracy": {
+        "P0": {
+          "accuracy": 1.0,
+          "correct": 14,
+          "total": 14
+        },
+        "P1": {
+          "accuracy": 1.0,
+          "correct": 4,
+          "total": 4
+        },
+        "P2": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 2
+        },
+        "P3": {
+          "accuracy": 0.3,
+          "correct": 6,
+          "total": 20
+        },
+        "P4": {
+          "accuracy": 0.6666666666666666,
+          "correct": 12,
+          "total": 18
+        },
+        "P5": {
+          "accuracy": 1.0,
+          "correct": 18,
+          "total": 18
+        },
+        "P6": {
+          "accuracy": 0.75,
+          "correct": 18,
+          "total": 24
+        },
+        "P7": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 10
+        },
+        "P8": {
+          "accuracy": 1.0,
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          12,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "total_samples": 116,
+      "top_errors": [
+        [
+          "P3",
+          "P4",
+          14
+        ],
+        [
+          "P7",
+          "P6",
+          10
+        ],
+        [
+          "P4",
+          "P3",
+          6
+        ]
+      ],
+      "event_accuracy": {
+        "Secure needle grasp": 1.0,
+        "Successful puncture": 0.3,
+        "Needle passed through tissue": 0.6666666666666666,
+        "Receiving-instrument grasp": 1.0,
+        "Needle extraction": 0.75
+      }
+    },
+    "P2": {
+      "overall_accuracy": 0.6551724137931034,
+      "mae": 0.3448275862068966,
+      "per_state_accuracy": {
+        "P0": {
+          "accuracy": 1.0,
+          "correct": 14,
+          "total": 14
+        },
+        "P1": {
+          "accuracy": 1.0,
+          "correct": 4,
+          "total": 4
+        },
+        "P2": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 2
+        },
+        "P3": {
+          "accuracy": 0.3,
+          "correct": 6,
+          "total": 20
+        },
+        "P4": {
+          "accuracy": 0.6666666666666666,
+          "correct": 12,
+          "total": 18
+        },
+        "P5": {
+          "accuracy": 1.0,
+          "correct": 18,
+          "total": 18
+        },
+        "P6": {
+          "accuracy": 0.5833333333333334,
+          "correct": 14,
+          "total": 24
+        },
+        "P7": {
+          "accuracy": 0.2,
+          "correct": 2,
+          "total": 10
+        },
+        "P8": {
+          "accuracy": 1.0,
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          14,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          12,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "total_samples": 116,
+      "top_errors": [
+        [
+          "P3",
+          "P4",
+          14
+        ],
+        [
+          "P6",
+          "P7",
+          10
+        ],
+        [
+          "P7",
+          "P6",
+          8
+        ]
+      ],
+      "event_accuracy": {
+        "Secure needle grasp": 1.0,
+        "Successful puncture": 0.3,
+        "Needle passed through tissue": 0.6666666666666666,
+        "Receiving-instrument grasp": 1.0,
+        "Needle extraction": 0.5833333333333334
+      }
+    },
+    "P3": {
+      "overall_accuracy": 0.7413793103448276,
+      "mae": 0.25862068965517243,
+      "per_state_accuracy": {
+        "P0": {
+          "accuracy": 1.0,
+          "correct": 14,
+          "total": 14
+        },
+        "P1": {
+          "accuracy": 1.0,
+          "correct": 4,
+          "total": 4
+        },
+        "P2": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 2
+        },
+        "P3": {
+          "accuracy": 0.6,
+          "correct": 12,
+          "total": 20
+        },
+        "P4": {
+          "accuracy": 0.4444444444444444,
+          "correct": 8,
+          "total": 18
+        },
+        "P5": {
+          "accuracy": 1.0,
+          "correct": 18,
+          "total": 18
+        },
+        "P6": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "total": 24
+        },
+        "P7": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 10
+        },
+        "P8": {
+          "accuracy": 1.0,
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          12,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "total_samples": 116,
+      "top_errors": [
+        [
+          "P4",
+          "P3",
+          10
+        ],
+        [
+          "P7",
+          "P6",
+          10
+        ],
+        [
+          "P3",
+          "P4",
+          8
+        ]
+      ],
+      "event_accuracy": {
+        "Secure needle grasp": 1.0,
+        "Successful puncture": 0.6,
+        "Needle passed through tissue": 0.4444444444444444,
+        "Receiving-instrument grasp": 1.0,
+        "Needle extraction": 1.0
+      }
+    },
+    "P4": {
+      "overall_accuracy": 0.7413793103448276,
+      "mae": 0.25862068965517243,
+      "per_state_accuracy": {
+        "P0": {
+          "accuracy": 1.0,
+          "correct": 14,
+          "total": 14
+        },
+        "P1": {
+          "accuracy": 1.0,
+          "correct": 4,
+          "total": 4
+        },
+        "P2": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 2
+        },
+        "P3": {
+          "accuracy": 0.6,
+          "correct": 12,
+          "total": 20
+        },
+        "P4": {
+          "accuracy": 0.4444444444444444,
+          "correct": 8,
+          "total": 18
+        },
+        "P5": {
+          "accuracy": 1.0,
+          "correct": 18,
+          "total": 18
+        },
+        "P6": {
+          "accuracy": 1.0,
+          "correct": 24,
+          "total": 24
+        },
+        "P7": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 10
+        },
+        "P8": {
+          "accuracy": 1.0,
+          "correct": 6,
+          "total": 6
+        }
+      },
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          12,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      ],
+      "total_samples": 116,
+      "top_errors": [
+        [
+          "P4",
+          "P3",
+          10
+        ],
+        [
+          "P7",
+          "P6",
+          10
+        ],
+        [
+          "P3",
+          "P4",
+          8
+        ]
+      ],
+      "event_accuracy": {
+        "Secure needle grasp": 1.0,
+        "Successful puncture": 0.6,
+        "Needle passed through tissue": 0.4444444444444444,
+        "Receiving-instrument grasp": 1.0,
+        "Needle extraction": 1.0
+      }
+    }
+  },
+  "eval_baseline_metrics": {
+    "overall_accuracy": 0.7241379310344828,
+    "mae": 0.27586206896551724,
+    "per_state_accuracy": {
+      "P0": {
+        "accuracy": 1.0,
+        "correct": 7,
+        "total": 7
+      },
+      "P1": {
+        "accuracy": 1.0,
+        "correct": 2,
+        "total": 2
+      },
+      "P2": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 1
+      },
+      "P3": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 10
+      },
+      "P4": {
+        "accuracy": 1.0,
+        "correct": 9,
+        "total": 9
+      },
+      "P5": {
+        "accuracy": 1.0,
+        "correct": 9,
+        "total": 9
+      },
+      "P6": {
+        "accuracy": 1.0,
+        "correct": 12,
+        "total": 12
+      },
+      "P7": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 5
+      },
+      "P8": {
+        "accuracy": 1.0,
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "confusion_matrix": [
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "total_samples": 58,
+    "top_errors": [
+      [
+        "P3",
+        "P4",
+        10
+      ],
+      [
+        "P7",
+        "P6",
+        5
+      ],
+      [
+        "P2",
+        "P1",
+        1
+      ]
+    ],
+    "event_accuracy": {
+      "Secure needle grasp": 1.0,
+      "Successful puncture": 0.0,
+      "Needle passed through tissue": 1.0,
+      "Receiving-instrument grasp": 1.0,
+      "Needle extraction": 1.0
+    }
+  },
+  "eval_refined_metrics": {
+    "overall_accuracy": 0.7413793103448276,
+    "mae": 0.25862068965517243,
+    "per_state_accuracy": {
+      "P0": {
+        "accuracy": 1.0,
+        "correct": 7,
+        "total": 7
+      },
+      "P1": {
+        "accuracy": 1.0,
+        "correct": 2,
+        "total": 2
+      },
+      "P2": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 1
+      },
+      "P3": {
+        "accuracy": 0.6,
+        "correct": 6,
+        "total": 10
+      },
+      "P4": {
+        "accuracy": 0.4444444444444444,
+        "correct": 4,
+        "total": 9
+      },
+      "P5": {
+        "accuracy": 1.0,
+        "correct": 9,
+        "total": 9
+      },
+      "P6": {
+        "accuracy": 1.0,
+        "correct": 12,
+        "total": 12
+      },
+      "P7": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 5
+      },
+      "P8": {
+        "accuracy": 1.0,
+        "correct": 3,
+        "total": 3
+      }
+    },
+    "confusion_matrix": [
+      [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "total_samples": 58,
+    "top_errors": [
+      [
+        "P4",
+        "P3",
+        5
+      ],
+      [
+        "P7",
+        "P6",
+        5
+      ],
+      [
+        "P3",
+        "P4",
+        4
+      ]
+    ],
+    "event_accuracy": {
+      "Secure needle grasp": 1.0,
+      "Successful puncture": 0.6,
+      "Needle passed through tissue": 0.4444444444444444,
+      "Receiving-instrument grasp": 1.0,
+      "Needle extraction": 1.0
+    }
+  },
+  "executed_trials_history": {
+    "Suturing_B001_c1": {
+      "trial_id": "Suturing_B001",
+      "capture": 1,
+      "baseline_metrics": {
+        "overall_accuracy": 0.723404255319149,
+        "mae": 0.48936170212765956,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 10,
+            "total": 10
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 8
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 11,
+            "total": 11
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "total_samples": 47,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            8
+          ],
+          [
+            "P2",
+            "P1",
+            2
+          ],
+          [
+            "P7",
+            "P1",
+            2
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.7659574468085106,
+        "mae": 0.5531914893617021,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 0.8,
+            "correct": 8,
+            "total": 10
+          },
+          "P2": {
+            "accuracy": 0.5,
+            "correct": 1,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.5,
+            "correct": 4,
+            "total": 8
+          },
+          "P4": {
+            "accuracy": 0.9090909090909091,
+            "correct": 10,
+            "total": 11
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "total_samples": 47,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            4
+          ],
+          [
+            "P7",
+            "P1",
+            2
+          ],
+          [
+            "P1",
+            "P2",
+            1
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 0.8,
+          "Successful puncture": 0.5,
+          "Needle passed through tissue": 0.9090909090909091,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      }
+    },
+    "Suturing_B001_c2": {
+      "trial_id": "Suturing_B001",
+      "capture": 2,
+      "baseline_metrics": {
+        "overall_accuracy": 0.7021276595744681,
+        "mae": 0.4574468085106383,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 20,
+            "total": 20
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 4
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 19
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 20,
+            "total": 20
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            19,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 94,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            19
+          ],
+          [
+            "P2",
+            "P1",
+            4
+          ],
+          [
+            "P7",
+            "P1",
+            3
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.7659574468085106,
+        "mae": 0.5,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P1": {
+            "accuracy": 0.8,
+            "correct": 16,
+            "total": 20
+          },
+          "P2": {
+            "accuracy": 0.75,
+            "correct": 3,
+            "total": 4
+          },
+          "P3": {
+            "accuracy": 0.47368421052631576,
+            "correct": 9,
+            "total": 19
+          },
+          "P4": {
+            "accuracy": 0.9,
+            "correct": 18,
+            "total": 20
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P6": {
+            "accuracy": 0.7142857142857143,
+            "correct": 5,
+            "total": 7
+          },
+          "P7": {
+            "accuracy": 0.4,
+            "correct": 2,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            16,
+            2,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            9,
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            18,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            2,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 94,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            10
+          ],
+          [
+            "P7",
+            "P1",
+            3
+          ],
+          [
+            "P1",
+            "P2",
+            2
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 0.8,
+          "Successful puncture": 0.47368421052631576,
+          "Needle passed through tissue": 0.9,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 0.7142857142857143
+        }
+      }
+    },
+    "Suturing_B002_c1": {
+      "trial_id": "Suturing_B002",
+      "capture": 1,
+      "baseline_metrics": {
+        "overall_accuracy": 0.7068965517241379,
+        "mae": 0.29310344827586204,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 11
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 10,
+            "total": 10
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 4
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 58,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            11
+          ],
+          [
+            "P7",
+            "P6",
+            4
+          ],
+          [
+            "P2",
+            "P1",
+            2
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.7413793103448276,
+        "mae": 0.25862068965517243,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 0.7777777777777778,
+            "correct": 7,
+            "total": 9
+          },
+          "P2": {
+            "accuracy": 0.5,
+            "correct": 1,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.7272727272727273,
+            "correct": 8,
+            "total": 11
+          },
+          "P4": {
+            "accuracy": 0.4444444444444444,
+            "correct": 4,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 10,
+            "total": 10
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 4
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 58,
+        "top_errors": [
+          [
+            "P4",
+            "P3",
+            5
+          ],
+          [
+            "P7",
+            "P6",
+            4
+          ],
+          [
+            "P3",
+            "P4",
+            3
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 0.7777777777777778,
+          "Successful puncture": 0.7272727272727273,
+          "Needle passed through tissue": 0.4444444444444444,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      }
+    },
+    "Suturing_B003_c1": {
+      "trial_id": "Suturing_B003",
+      "capture": 1,
+      "baseline_metrics": {
+        "overall_accuracy": 0.7241379310344828,
+        "mae": 0.27586206896551724,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 10
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 12,
+            "total": 12
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 58,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            10
+          ],
+          [
+            "P7",
+            "P6",
+            5
+          ],
+          [
+            "P2",
+            "P1",
+            1
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.7413793103448276,
+        "mae": 0.25862068965517243,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          },
+          "P3": {
+            "accuracy": 0.6,
+            "correct": 6,
+            "total": 10
+          },
+          "P4": {
+            "accuracy": 0.4444444444444444,
+            "correct": 4,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 12,
+            "total": 12
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 58,
+        "top_errors": [
+          [
+            "P4",
+            "P3",
+            5
+          ],
+          [
+            "P7",
+            "P6",
+            5
+          ],
+          [
+            "P3",
+            "P4",
+            4
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.6,
+          "Needle passed through tissue": 0.4444444444444444,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      }
+    },
+    "Suturing_C001_c2": {
+      "trial_id": "Suturing_C001",
+      "capture": 2,
+      "baseline_metrics": {
+        "overall_accuracy": 0.7037037037037037,
+        "mae": 0.3888888888888889,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 8,
+            "total": 8
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 9
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "total_samples": 54,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            9
+          ],
+          [
+            "P7",
+            "P6",
+            4
+          ],
+          [
+            "P2",
+            "P1",
+            2
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.6666666666666666,
+        "mae": 0.42592592592592593,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 0.75,
+            "correct": 6,
+            "total": 8
+          },
+          "P2": {
+            "accuracy": 0.5,
+            "correct": 1,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.1111111111111111,
+            "correct": 1,
+            "total": 9
+          },
+          "P4": {
+            "accuracy": 0.4444444444444444,
+            "correct": 4,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P6": {
+            "accuracy": 0.8333333333333334,
+            "correct": 5,
+            "total": 6
+          },
+          "P7": {
+            "accuracy": 0.8,
+            "correct": 4,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "total_samples": 54,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            8
+          ],
+          [
+            "P4",
+            "P3",
+            5
+          ],
+          [
+            "P1",
+            "P2",
+            1
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 0.75,
+          "Successful puncture": 0.1111111111111111,
+          "Needle passed through tissue": 0.4444444444444444,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 0.8333333333333334
+        }
+      }
+    },
+    "Suturing_C003_c1": {
+      "trial_id": "Suturing_C003",
+      "capture": 1,
+      "baseline_metrics": {
+        "overall_accuracy": 0.7547169811320755,
+        "mae": 0.24528301886792453,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 3
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 7
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 8,
+            "total": 8
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 8,
+            "total": 8
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 5,
+            "total": 5
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        ],
+        "total_samples": 53,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            7
+          ],
+          [
+            "P2",
+            "P1",
+            3
+          ],
+          [
+            "P7",
+            "P6",
+            3
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.7547169811320755,
+        "mae": 0.24528301886792453,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P2": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          },
+          "P3": {
+            "accuracy": 0.2857142857142857,
+            "correct": 2,
+            "total": 7
+          },
+          "P4": {
+            "accuracy": 0.25,
+            "correct": 2,
+            "total": 8
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 0.875,
+            "correct": 7,
+            "total": 8
+          },
+          "P7": {
+            "accuracy": 0.6666666666666666,
+            "correct": 2,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 5,
+            "total": 5
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        ],
+        "total_samples": 53,
+        "top_errors": [
+          [
+            "P4",
+            "P3",
+            6
+          ],
+          [
+            "P3",
+            "P4",
+            5
+          ],
+          [
+            "P6",
+            "P7",
+            1
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.2857142857142857,
+          "Needle passed through tissue": 0.25,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 0.875
+        }
+      }
+    },
+    "Suturing_B002_c2": {
+      "trial_id": "Suturing_B002",
+      "capture": 2,
+      "baseline_metrics": {
+        "overall_accuracy": 0.7068965517241379,
+        "mae": 0.29310344827586204,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 11
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 10,
+            "total": 10
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 4
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 58,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            11
+          ],
+          [
+            "P7",
+            "P6",
+            4
+          ],
+          [
+            "P2",
+            "P1",
+            2
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.7413793103448276,
+        "mae": 0.25862068965517243,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 0.7777777777777778,
+            "correct": 7,
+            "total": 9
+          },
+          "P2": {
+            "accuracy": 0.5,
+            "correct": 1,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.7272727272727273,
+            "correct": 8,
+            "total": 11
+          },
+          "P4": {
+            "accuracy": 0.4444444444444444,
+            "correct": 4,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 10,
+            "total": 10
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 4
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            8,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 58,
+        "top_errors": [
+          [
+            "P4",
+            "P3",
+            5
+          ],
+          [
+            "P7",
+            "P6",
+            4
+          ],
+          [
+            "P3",
+            "P4",
+            3
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 0.7777777777777778,
+          "Successful puncture": 0.7272727272727273,
+          "Needle passed through tissue": 0.4444444444444444,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      }
+    },
+    "Suturing_B003_c2": {
+      "trial_id": "Suturing_B003",
+      "capture": 2,
+      "baseline_metrics": {
+        "overall_accuracy": 0.7241379310344828,
+        "mae": 0.27586206896551724,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 10
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 12,
+            "total": 12
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 58,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            10
+          ],
+          [
+            "P7",
+            "P6",
+            5
+          ],
+          [
+            "P2",
+            "P1",
+            1
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.7413793103448276,
+        "mae": 0.25862068965517243,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          },
+          "P3": {
+            "accuracy": 0.6,
+            "correct": 6,
+            "total": 10
+          },
+          "P4": {
+            "accuracy": 0.4444444444444444,
+            "correct": 4,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 12,
+            "total": 12
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          }
+        },
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "total_samples": 58,
+        "top_errors": [
+          [
+            "P4",
+            "P3",
+            5
+          ],
+          [
+            "P7",
+            "P6",
+            5
+          ],
+          [
+            "P3",
+            "P4",
+            4
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.6,
+          "Needle passed through tissue": 0.4444444444444444,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      }
+    },
+    "Suturing_C001_c1": {
+      "trial_id": "Suturing_C001",
+      "capture": 1,
+      "baseline_metrics": {
+        "overall_accuracy": 0.7037037037037037,
+        "mae": 0.3888888888888889,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 8,
+            "total": 8
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 9
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "total_samples": 54,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            9
+          ],
+          [
+            "P7",
+            "P6",
+            4
+          ],
+          [
+            "P2",
+            "P1",
+            2
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.6666666666666666,
+        "mae": 0.42592592592592593,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 0.75,
+            "correct": 6,
+            "total": 8
+          },
+          "P2": {
+            "accuracy": 0.5,
+            "correct": 1,
+            "total": 2
+          },
+          "P3": {
+            "accuracy": 0.1111111111111111,
+            "correct": 1,
+            "total": 9
+          },
+          "P4": {
+            "accuracy": 0.4444444444444444,
+            "correct": 4,
+            "total": 9
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P6": {
+            "accuracy": 0.8333333333333334,
+            "correct": 5,
+            "total": 6
+          },
+          "P7": {
+            "accuracy": 0.8,
+            "correct": 4,
+            "total": 5
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "total_samples": 54,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            8
+          ],
+          [
+            "P4",
+            "P3",
+            5
+          ],
+          [
+            "P1",
+            "P2",
+            1
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 0.75,
+          "Successful puncture": 0.1111111111111111,
+          "Needle passed through tissue": 0.4444444444444444,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 0.8333333333333334
+        }
+      }
+    },
+    "Suturing_C003_c2": {
+      "trial_id": "Suturing_C003",
+      "capture": 2,
+      "baseline_metrics": {
+        "overall_accuracy": 0.7547169811320755,
+        "mae": 0.24528301886792453,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 3
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 7
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 8,
+            "total": 8
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 8,
+            "total": 8
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 5,
+            "total": 5
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        ],
+        "total_samples": 53,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            7
+          ],
+          [
+            "P2",
+            "P1",
+            3
+          ],
+          [
+            "P7",
+            "P6",
+            3
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.7547169811320755,
+        "mae": 0.24528301886792453,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 4,
+            "total": 4
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 9,
+            "total": 9
+          },
+          "P2": {
+            "accuracy": 1.0,
+            "correct": 3,
+            "total": 3
+          },
+          "P3": {
+            "accuracy": 0.2857142857142857,
+            "correct": 2,
+            "total": 7
+          },
+          "P4": {
+            "accuracy": 0.25,
+            "correct": 2,
+            "total": 8
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 0.875,
+            "correct": 7,
+            "total": 8
+          },
+          "P7": {
+            "accuracy": 0.6666666666666666,
+            "correct": 2,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 5,
+            "total": 5
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            6,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ]
+        ],
+        "total_samples": 53,
+        "top_errors": [
+          [
+            "P4",
+            "P3",
+            6
+          ],
+          [
+            "P3",
+            "P4",
+            5
+          ],
+          [
+            "P6",
+            "P7",
+            1
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.2857142857142857,
+          "Needle passed through tissue": 0.25,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 0.875
+        }
+      }
+    },
+    "Suturing_I005_c1": {
+      "trial_id": "Suturing_I005",
+      "capture": 1,
+      "baseline_metrics": {
+        "overall_accuracy": 0.6825396825396826,
+        "mae": 0.31746031746031744,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 5,
+            "total": 5
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 11,
+            "total": 11
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 5
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 12
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 12,
+            "total": 12
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "total_samples": 63,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            12
+          ],
+          [
+            "P2",
+            "P1",
+            5
+          ],
+          [
+            "P7",
+            "P6",
+            3
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.6825396825396826,
+        "mae": 0.31746031746031744,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 5,
+            "total": 5
+          },
+          "P1": {
+            "accuracy": 0.8181818181818182,
+            "correct": 9,
+            "total": 11
+          },
+          "P2": {
+            "accuracy": 0.4,
+            "correct": 2,
+            "total": 5
+          },
+          "P3": {
+            "accuracy": 0.3333333333333333,
+            "correct": 4,
+            "total": 12
+          },
+          "P4": {
+            "accuracy": 0.6666666666666666,
+            "correct": 8,
+            "total": 12
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 0.8571428571428571,
+            "correct": 6,
+            "total": 7
+          },
+          "P7": {
+            "accuracy": 0.3333333333333333,
+            "correct": 1,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "total_samples": 63,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            8
+          ],
+          [
+            "P4",
+            "P3",
+            4
+          ],
+          [
+            "P2",
+            "P1",
+            3
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 0.8181818181818182,
+          "Successful puncture": 0.3333333333333333,
+          "Needle passed through tissue": 0.6666666666666666,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 0.8571428571428571
+        }
+      }
+    },
+    "Suturing_I005_c2": {
+      "trial_id": "Suturing_I005",
+      "capture": 2,
+      "baseline_metrics": {
+        "overall_accuracy": 0.6825396825396826,
+        "mae": 0.31746031746031744,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 5,
+            "total": 5
+          },
+          "P1": {
+            "accuracy": 1.0,
+            "correct": 11,
+            "total": 11
+          },
+          "P2": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 5
+          },
+          "P3": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 12
+          },
+          "P4": {
+            "accuracy": 1.0,
+            "correct": 12,
+            "total": 12
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 1.0,
+            "correct": 7,
+            "total": 7
+          },
+          "P7": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "total_samples": 63,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            12
+          ],
+          [
+            "P2",
+            "P1",
+            5
+          ],
+          [
+            "P7",
+            "P6",
+            3
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 1.0,
+          "Successful puncture": 0.0,
+          "Needle passed through tissue": 1.0,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 1.0
+        }
+      },
+      "refined_metrics": {
+        "overall_accuracy": 0.6825396825396826,
+        "mae": 0.31746031746031744,
+        "per_state_accuracy": {
+          "P0": {
+            "accuracy": 1.0,
+            "correct": 5,
+            "total": 5
+          },
+          "P1": {
+            "accuracy": 0.8181818181818182,
+            "correct": 9,
+            "total": 11
+          },
+          "P2": {
+            "accuracy": 0.4,
+            "correct": 2,
+            "total": 5
+          },
+          "P3": {
+            "accuracy": 0.3333333333333333,
+            "correct": 4,
+            "total": 12
+          },
+          "P4": {
+            "accuracy": 0.6666666666666666,
+            "correct": 8,
+            "total": 12
+          },
+          "P5": {
+            "accuracy": 1.0,
+            "correct": 6,
+            "total": 6
+          },
+          "P6": {
+            "accuracy": 0.8571428571428571,
+            "correct": 6,
+            "total": 7
+          },
+          "P7": {
+            "accuracy": 0.3333333333333333,
+            "correct": 1,
+            "total": 3
+          },
+          "P8": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          }
+        },
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "total_samples": 63,
+        "top_errors": [
+          [
+            "P3",
+            "P4",
+            8
+          ],
+          [
+            "P4",
+            "P3",
+            4
+          ],
+          [
+            "P2",
+            "P1",
+            3
+          ]
+        ],
+        "event_accuracy": {
+          "Secure needle grasp": 0.8181818181818182,
+          "Successful puncture": 0.3333333333333333,
+          "Needle passed through tissue": 0.6666666666666666,
+          "Receiving-instrument grasp": 1.0,
+          "Needle extraction": 0.8571428571428571
+        }
+      }
+    }
+  }
+}

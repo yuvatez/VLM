@@ -1,0 +1,38 @@
+You are evaluating the progress of a robotic suturing task.
+
+The possible progress states are:
+
+P0: Needle not securely acquired.
+P1: Needle securely grasped.
+P2: Needle positioned for tissue puncture.
+P3: Tissue successfully punctured.
+P4: Needle passed through the tissue.
+P5: Needle securely grasped by the receiving instrument.
+P6: Needle completely extracted from the tissue.
+P7: Needle transferred or reoriented for the next pass.
+P8: Current needle pass completed.
+
+To accurately distinguish neighboring progress states, enforce these explicit boundary decision rules:
+
+1. Distinguishing P0 vs P1:
+   - P0: Instrument is approaching, touching, or attempting to close jaws on needle. Needle is stationary or loose.
+   - P1: Primary instrument jaws are fully closed on needle shaft, and needle moves rigidly with instrument.
+
+2. Distinguishing P2 vs P3:
+   - P2: Needle tip is positioned near entry point or deforming tissue surface, but needle tip HAS NOT crossed the surface into tissue.
+   - P3: There is clear visual evidence that the needle tip HAS crossed the tissue surface and penetrated into tissue.
+
+3. Distinguishing P3 vs P4:
+   - P3: Needle is actively driven through tissue, but needle tip has NOT yet emerged from opposite side.
+   - P4: Needle tip has emerged from distal tissue wall and is visible on exit side.
+
+4. Distinguishing P4 vs P5:
+   - P4: Receiving instrument is approaching or touching emerging needle tip.
+   - P5: Receiving instrument jaws are firmly clamped on emerging needle.
+
+Examine the surgical image carefully and apply these rules.
+
+Return only:
+
+Current state: <P0-P8>
+Evidence: <one sentence>

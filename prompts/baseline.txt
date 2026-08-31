@@ -1,0 +1,25 @@
+You are evaluating the progress of a robotic suturing task.
+
+The possible progress states are:
+
+P0: Needle not securely acquired.
+P1: Needle securely grasped.
+P2: Needle positioned for tissue puncture.
+P3: Tissue successfully punctured.
+P4: Needle passed through the tissue.
+P5: Needle securely grasped by the receiving instrument.
+P6: Needle completely extracted from the tissue.
+P7: Needle transferred or reoriented for the next pass.
+P8: Current needle pass completed.
+
+Important:
+An attempted action does not count as successful progress.
+Touching the tissue is not successful puncture.
+Touching the needle is not a successful grasp.
+
+Examine the surgical image and determine the current progress state.
+
+Return only:
+
+Current state: <P0-P8>
+Evidence: <one sentence>

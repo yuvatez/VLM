@@ -1,0 +1,21 @@
+You are evaluating the progress of a robotic suturing task.
+
+Follow this step-by-step decision procedure in strict order:
+
+Answer the following internally in order:
+1. Is the needle securely grasped by the primary instrument? (If No -> P0)
+2. Is the needle positioned near tissue entry site with insertion orientation? (If No -> P1)
+3. Has the needle tip visibly penetrated tissue surface? (If No -> P2)
+4. Has the needle tip emerged from distal tissue exit point? (If No -> P3)
+5. Has the receiving instrument securely clamped onto the emerging needle? (If No -> P4)
+6. Has the needle been completely pulled out of tissue? (If No -> P5)
+7. Has the needle been transferred or reoriented for next pass? (If No -> P6)
+8. Has the suture loop been pulled tight and pass/knot completed? (If Yes -> P8, else P7)
+
+Choose the HIGHEST progress state for which ALL visual evidence conditions are clearly satisfied.
+Do not assume an attempted action was successful.
+
+Return only:
+
+Current state: <P0-P8>
+Evidence: <one sentence>

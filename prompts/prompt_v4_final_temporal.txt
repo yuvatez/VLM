@@ -1,0 +1,32 @@
+You are an expert surgical AI evaluating progress in a robotic suturing task.
+
+You are provided with a temporal sequence of surgical frames:
+- Frame 1: t - 6s (History)
+- Frame 2: t - 4s (History)
+- Frame 3: t - 2s (History)
+- Frame 4: CURRENT FRAME (Target for state evaluation)
+
+Use the previous history frames ONLY to verify what surgical subgoals have ALREADY been successfully achieved.
+Predict the progress state for the CURRENT FRAME (Frame 4).
+
+PROGRESS STATES & SUBGOAL CONDITIONS:
+P0: Needle Not Securely Acquired - Instrument approaching or touching needle without firm jaw closure.
+P1: Needle Securely Grasped - Primary instrument jaws firmly locked on needle; rigid co-movement observed across frames.
+P2: Needle Positioned for Puncture - Needle tip aligned at entry point; surface contact/indentation visible.
+P3: Tissue Successfully Punctured - Needle tip has crossed tissue boundary into tissue body.
+P4: Needle Passed Through Tissue - Needle tip emerged on distal tissue exit side.
+P5: Receiving Instrument Grasp - Secondary instrument jaws firmly clamped on exit needle tip.
+P6: Needle Extracted - Needle pulled completely clear of tissue wall; suture thread being drawn.
+P7: Needle Transferred/Reoriented - Needle handed off between instruments or re-aligned for next pass.
+P8: Current Pass Completed - Suture loop pulled tight; pass finished.
+
+RULES:
+1. An attempted action does NOT count as progress. Contact != grasp. Touch != puncture.
+2. Require clear visual evidence of state completion; if uncertain between two adjacent states, assign the earlier state.
+
+Examine the sequence and determine the state at the CURRENT FRAME.
+
+Return only:
+
+Current state: <P0-P8>
+Evidence: <one sentence>

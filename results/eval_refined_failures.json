@@ -1,0 +1,1952 @@
+[
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "14.0",
+    "frame_id": "420",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_00420.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "16.0",
+    "frame_id": "480",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_00480.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "18.0",
+    "frame_id": "540",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_00540.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "20.0",
+    "frame_id": "600",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_00600.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "22.0",
+    "frame_id": "660",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_00660.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "36.0",
+    "frame_id": "1080",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_01080.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "44.0",
+    "frame_id": "1320",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_01320.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "46.0",
+    "frame_id": "1380",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_01380.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "48.0",
+    "frame_id": "1440",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_01440.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "50.0",
+    "frame_id": "1500",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_01500.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "52.0",
+    "frame_id": "1560",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_01560.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "68.0",
+    "frame_id": "2040",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_02040.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "70.0",
+    "frame_id": "2100",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_02100.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "78.0",
+    "frame_id": "2340",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_02340.png",
+    "ground_truth": "P6",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "80.0",
+    "frame_id": "2400",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_02400.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "86.0",
+    "frame_id": "2580",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_02580.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "88.0",
+    "frame_id": "2640",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_02640.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "2",
+    "time_sec": "92.0",
+    "frame_id": "2760",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c2_frame_02760.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "16.0",
+    "frame_id": "480",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_00480.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "18.0",
+    "frame_id": "540",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_00540.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "20.0",
+    "frame_id": "600",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_00600.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "22.0",
+    "frame_id": "660",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_00660.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "42.0",
+    "frame_id": "1260",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_01260.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "58.0",
+    "frame_id": "1740",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_01740.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "62.0",
+    "frame_id": "1860",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_01860.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "76.0",
+    "frame_id": "2280",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_02280.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "78.0",
+    "frame_id": "2340",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_02340.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "80.0",
+    "frame_id": "2400",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_02400.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "82.0",
+    "frame_id": "2460",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_02460.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "88.0",
+    "frame_id": "2640",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_02640.png",
+    "ground_truth": "P6",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "1",
+    "time_sec": "92.0",
+    "frame_id": "2760",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c1_frame_02760.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "14.0",
+    "frame_id": "420",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_00420.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "16.0",
+    "frame_id": "480",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_00480.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "18.0",
+    "frame_id": "540",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_00540.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "20.0",
+    "frame_id": "600",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_00600.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "22.0",
+    "frame_id": "660",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_00660.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "36.0",
+    "frame_id": "1080",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_01080.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "44.0",
+    "frame_id": "1320",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_01320.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "46.0",
+    "frame_id": "1380",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_01380.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "48.0",
+    "frame_id": "1440",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_01440.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "50.0",
+    "frame_id": "1500",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_01500.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "52.0",
+    "frame_id": "1560",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_01560.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "68.0",
+    "frame_id": "2040",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_02040.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "70.0",
+    "frame_id": "2100",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_02100.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "78.0",
+    "frame_id": "2340",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_02340.png",
+    "ground_truth": "P6",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "80.0",
+    "frame_id": "2400",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_02400.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "86.0",
+    "frame_id": "2580",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_02580.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "88.0",
+    "frame_id": "2640",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_02640.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C001",
+    "capture": "1",
+    "time_sec": "92.0",
+    "frame_id": "2760",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C001/Suturing_C001_c1_frame_02760.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "16.0",
+    "frame_id": "480",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_00480.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "18.0",
+    "frame_id": "540",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_00540.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "20.0",
+    "frame_id": "600",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_00600.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "22.0",
+    "frame_id": "660",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_00660.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "42.0",
+    "frame_id": "1260",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_01260.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "58.0",
+    "frame_id": "1740",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_01740.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "62.0",
+    "frame_id": "1860",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_01860.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "76.0",
+    "frame_id": "2280",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_02280.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "78.0",
+    "frame_id": "2340",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_02340.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "80.0",
+    "frame_id": "2400",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_02400.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "82.0",
+    "frame_id": "2460",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_02460.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "88.0",
+    "frame_id": "2640",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_02640.png",
+    "ground_truth": "P6",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_C003",
+    "capture": "2",
+    "time_sec": "92.0",
+    "frame_id": "2760",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_C003/Suturing_C003_c2_frame_02760.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "18.0",
+    "frame_id": "540",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_00540.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "24.0",
+    "frame_id": "720",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_00720.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "26.0",
+    "frame_id": "780",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_00780.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "28.0",
+    "frame_id": "840",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_00840.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "30.0",
+    "frame_id": "900",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_00900.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "32.0",
+    "frame_id": "960",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_00960.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "44.0",
+    "frame_id": "1320",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_01320.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "54.0",
+    "frame_id": "1620",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_01620.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "58.0",
+    "frame_id": "1740",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_01740.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "62.0",
+    "frame_id": "1860",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_01860.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "68.0",
+    "frame_id": "2040",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_02040.png",
+    "ground_truth": "P6",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "72.0",
+    "frame_id": "2160",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_02160.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "78.0",
+    "frame_id": "2340",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_02340.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "82.0",
+    "frame_id": "2460",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_02460.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "84.0",
+    "frame_id": "2520",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_02520.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "86.0",
+    "frame_id": "2580",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_02580.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "88.0",
+    "frame_id": "2640",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_02640.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "90.0",
+    "frame_id": "2700",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_02700.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "92.0",
+    "frame_id": "2760",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_02760.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "1",
+    "time_sec": "108.0",
+    "frame_id": "3240",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c1_frame_03240.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "18.0",
+    "frame_id": "540",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_00540.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "24.0",
+    "frame_id": "720",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_00720.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "26.0",
+    "frame_id": "780",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_00780.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "28.0",
+    "frame_id": "840",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_00840.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "30.0",
+    "frame_id": "900",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_00900.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "32.0",
+    "frame_id": "960",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_00960.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "44.0",
+    "frame_id": "1320",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_01320.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "54.0",
+    "frame_id": "1620",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_01620.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "58.0",
+    "frame_id": "1740",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_01740.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "62.0",
+    "frame_id": "1860",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_01860.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "68.0",
+    "frame_id": "2040",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_02040.png",
+    "ground_truth": "P6",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "72.0",
+    "frame_id": "2160",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_02160.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "78.0",
+    "frame_id": "2340",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_02340.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "82.0",
+    "frame_id": "2460",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_02460.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "84.0",
+    "frame_id": "2520",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_02520.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "86.0",
+    "frame_id": "2580",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_02580.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "88.0",
+    "frame_id": "2640",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_02640.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "90.0",
+    "frame_id": "2700",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_02700.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "92.0",
+    "frame_id": "2760",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_02760.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_I005",
+    "capture": "2",
+    "time_sec": "108.0",
+    "frame_id": "3240",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_I005/Suturing_I005_c2_frame_03240.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "24.0",
+    "frame_id": "720",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_00720.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "64.0",
+    "frame_id": "1920",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01920.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "104.0",
+    "frame_id": "3120",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03120.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "116.0",
+    "frame_id": "3480",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03480.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "120.0",
+    "frame_id": "3600",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03600.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "124.0",
+    "frame_id": "3720",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03720.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "136.0",
+    "frame_id": "4080",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04080.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "140.0",
+    "frame_id": "4200",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04200.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "144.0",
+    "frame_id": "4320",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04320.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "148.0",
+    "frame_id": "4440",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04440.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "152.0",
+    "frame_id": "4560",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04560.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "20.0",
+    "frame_id": "600",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00600.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "36.0",
+    "frame_id": "1080",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01080.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "48.0",
+    "frame_id": "1440",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01440.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "54.0",
+    "frame_id": "1620",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01620.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "62.0",
+    "frame_id": "1860",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01860.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "68.0",
+    "frame_id": "2040",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02040.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "76.0",
+    "frame_id": "2280",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02280.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "80.0",
+    "frame_id": "2400",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02400.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "82.0",
+    "frame_id": "2460",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02460.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "90.0",
+    "frame_id": "2700",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02700.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "92.0",
+    "frame_id": "2760",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02760.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "96.0",
+    "frame_id": "2880",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02880.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "98.0",
+    "frame_id": "2940",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02940.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "102.0",
+    "frame_id": "3060",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03060.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "1",
+    "time_sec": "104.0",
+    "frame_id": "3120",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03120.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "20.0",
+    "frame_id": "600",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00600.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "36.0",
+    "frame_id": "1080",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01080.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "48.0",
+    "frame_id": "1440",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01440.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "54.0",
+    "frame_id": "1620",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01620.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "62.0",
+    "frame_id": "1860",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01860.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "68.0",
+    "frame_id": "2040",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02040.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "76.0",
+    "frame_id": "2280",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02280.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "80.0",
+    "frame_id": "2400",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02400.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "82.0",
+    "frame_id": "2460",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02460.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "90.0",
+    "frame_id": "2700",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02700.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "92.0",
+    "frame_id": "2760",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02760.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "96.0",
+    "frame_id": "2880",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02880.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "98.0",
+    "frame_id": "2940",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02940.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "102.0",
+    "frame_id": "3060",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03060.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B002",
+    "capture": "2",
+    "time_sec": "104.0",
+    "frame_id": "3120",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03120.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "8.0",
+    "frame_id": "240",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00240.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "14.0",
+    "frame_id": "420",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00420.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "22.0",
+    "frame_id": "660",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00660.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "32.0",
+    "frame_id": "960",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00960.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "36.0",
+    "frame_id": "1080",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01080.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "40.0",
+    "frame_id": "1200",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01200.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "46.0",
+    "frame_id": "1380",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01380.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "56.0",
+    "frame_id": "1680",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01680.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "58.0",
+    "frame_id": "1740",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01740.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "60.0",
+    "frame_id": "1800",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01800.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "62.0",
+    "frame_id": "1860",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01860.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "64.0",
+    "frame_id": "1920",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01920.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "72.0",
+    "frame_id": "2160",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02160.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "100.0",
+    "frame_id": "3000",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03000.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "1",
+    "time_sec": "102.0",
+    "frame_id": "3060",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03060.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "24.0",
+    "frame_id": "720",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_00720.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "26.0",
+    "frame_id": "780",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_00780.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "38.0",
+    "frame_id": "1140",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_01140.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "58.0",
+    "frame_id": "1740",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_01740.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "64.0",
+    "frame_id": "1920",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_01920.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "66.0",
+    "frame_id": "1980",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_01980.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "78.0",
+    "frame_id": "2340",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_02340.png",
+    "ground_truth": "P6",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "94.0",
+    "frame_id": "2820",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_02820.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "116.0",
+    "frame_id": "3480",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_03480.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P2",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "120.0",
+    "frame_id": "3600",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_03600.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "124.0",
+    "frame_id": "3720",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_03720.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "126.0",
+    "frame_id": "3780",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_03780.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "130.0",
+    "frame_id": "3900",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_03900.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "136.0",
+    "frame_id": "4080",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_04080.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "138.0",
+    "frame_id": "4140",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_04140.png",
+    "ground_truth": "P1",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "140.0",
+    "frame_id": "4200",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_04200.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "142.0",
+    "frame_id": "4260",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_04260.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "144.0",
+    "frame_id": "4320",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_04320.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "146.0",
+    "frame_id": "4380",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_04380.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "148.0",
+    "frame_id": "4440",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_04440.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "152.0",
+    "frame_id": "4560",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_04560.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "2",
+    "time_sec": "158.0",
+    "frame_id": "4740",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c2_frame_04740.png",
+    "ground_truth": "P6",
+    "refined_prediction": "P7",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "8.0",
+    "frame_id": "240",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00240.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "14.0",
+    "frame_id": "420",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00420.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "22.0",
+    "frame_id": "660",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00660.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "32.0",
+    "frame_id": "960",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00960.png",
+    "ground_truth": "P2",
+    "refined_prediction": "P1",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "36.0",
+    "frame_id": "1080",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01080.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "40.0",
+    "frame_id": "1200",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01200.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "46.0",
+    "frame_id": "1380",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01380.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "56.0",
+    "frame_id": "1680",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01680.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "58.0",
+    "frame_id": "1740",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01740.png",
+    "ground_truth": "P3",
+    "refined_prediction": "P4",
+    "likely_failure_reason": "Visually similar adjacent progress states under high temporal velocity."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "60.0",
+    "frame_id": "1800",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01800.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "62.0",
+    "frame_id": "1860",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01860.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "64.0",
+    "frame_id": "1920",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01920.png",
+    "ground_truth": "P4",
+    "refined_prediction": "P3",
+    "likely_failure_reason": "Tissue deformation obscures exact depth of needle tip penetration/emergence."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "72.0",
+    "frame_id": "2160",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02160.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "100.0",
+    "frame_id": "3000",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03000.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  },
+  {
+    "trial_id": "Suturing_B003",
+    "capture": "2",
+    "time_sec": "102.0",
+    "frame_id": "3060",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03060.png",
+    "ground_truth": "P7",
+    "refined_prediction": "P6",
+    "likely_failure_reason": "Needle partially hidden behind tissue wall during extraction/reorientation."
+  }
+]
