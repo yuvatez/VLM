@@ -1244,119 +1244,119 @@ Suturing_I001,2,138.0,4140,G11,3,P8,Knot tied and current pass completed,/Users/
 Suturing_I001,2,140.0,4200,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_I001/Suturing_I001_c2_frame_04200.png,4195
 Suturing_I001,2,142.0,4260,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_I001/Suturing_I001_c2_frame_04260.png,4255
 Suturing_I001,2,144.0,4320,G0_idle,4,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_I001/Suturing_I001_c2_frame_04320.png,4315
-Suturing_B003,1,0.0,0,G0_idle,0,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00000.png,0
-Suturing_B003,1,2.0,60,G1,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00060.png,60
-Suturing_B003,1,4.0,120,G5,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00120.png,120
-Suturing_B003,1,6.0,180,G5,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00180.png,180
-Suturing_B003,1,8.0,240,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00240.png,240
-Suturing_B003,1,10.0,300,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00300.png,300
-Suturing_B003,1,12.0,360,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00360.png,359
-Suturing_B003,1,14.0,420,G3,0,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00420.png,419
-Suturing_B003,1,16.0,480,G3,0,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00480.png,479
-Suturing_B003,1,18.0,540,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00540.png,539
-Suturing_B003,1,20.0,600,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00600.png,599
-Suturing_B003,1,22.0,660,G6,0,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00660.png,659
-Suturing_B003,1,24.0,720,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00720.png,719
-Suturing_B003,1,26.0,780,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00780.png,779
-Suturing_B003,1,28.0,840,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00840.png,839
-Suturing_B003,1,30.0,900,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00900.png,899
-Suturing_B003,1,32.0,960,G2,1,P2,Needle tip positioned for tissue puncture,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_00960.png,959
-Suturing_B003,1,34.0,1020,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01020.png,1019
-Suturing_B003,1,36.0,1080,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01080.png,1078
-Suturing_B003,1,38.0,1140,G3,1,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01140.png,1138
-Suturing_B003,1,40.0,1200,G3,1,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01200.png,1198
-Suturing_B003,1,42.0,1260,G6,1,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01260.png,1258
-Suturing_B003,1,44.0,1320,G6,1,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01320.png,1318
-Suturing_B003,1,46.0,1380,G6,1,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01380.png,1378
-Suturing_B003,1,48.0,1440,G4,2,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01440.png,1438
-Suturing_B003,1,50.0,1500,G4,2,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01500.png,1498
-Suturing_B003,1,52.0,1560,G2,2,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01560.png,1558
-Suturing_B003,1,54.0,1620,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01620.png,1618
-Suturing_B003,1,56.0,1680,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01680.png,1678
-Suturing_B003,1,58.0,1740,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01740.png,1737
-Suturing_B003,1,60.0,1800,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01800.png,1797
-Suturing_B003,1,62.0,1860,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01860.png,1857
-Suturing_B003,1,64.0,1920,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01920.png,1917
-Suturing_B003,1,66.0,1980,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_01980.png,1977
-Suturing_B003,1,68.0,2040,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02040.png,2037
-Suturing_B003,1,70.0,2100,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02100.png,2097
-Suturing_B003,1,72.0,2160,G6,2,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02160.png,2157
-Suturing_B003,1,74.0,2220,G4,3,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02220.png,2217
-Suturing_B003,1,76.0,2280,G4,3,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02280.png,2277
-Suturing_B003,1,78.0,2340,G4,3,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02340.png,2337
-Suturing_B003,1,80.0,2400,G2,3,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02400.png,2397
-Suturing_B003,1,82.0,2460,G3,3,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02460.png,2456
-Suturing_B003,1,84.0,2520,G3,3,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02520.png,2516
-Suturing_B003,1,86.0,2580,G3,3,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02580.png,2576
-Suturing_B003,1,88.0,2640,G3,3,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02640.png,2636
-Suturing_B003,1,90.0,2700,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02700.png,2696
-Suturing_B003,1,92.0,2760,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02760.png,2756
-Suturing_B003,1,94.0,2820,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02820.png,2816
-Suturing_B003,1,96.0,2880,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02880.png,2876
-Suturing_B003,1,98.0,2940,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_02940.png,2936
-Suturing_B003,1,100.0,3000,G6,3,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03000.png,2996
-Suturing_B003,1,102.0,3060,G6,3,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03060.png,3056
-Suturing_B003,1,104.0,3120,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03120.png,3115
-Suturing_B003,1,106.0,3180,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03180.png,3175
-Suturing_B003,1,108.0,3240,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03240.png,3235
-Suturing_B003,1,110.0,3300,G0_idle,4,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03300.png,3295
-Suturing_B003,1,112.0,3360,G0_idle,4,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03360.png,3355
-Suturing_B003,1,114.0,3420,G0_idle,4,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c1_frame_03420.png,3415
-Suturing_B003,2,0.0,0,G0_idle,0,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00000.png,0
-Suturing_B003,2,2.0,60,G1,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00060.png,60
-Suturing_B003,2,4.0,120,G5,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00120.png,120
-Suturing_B003,2,6.0,180,G5,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00180.png,180
-Suturing_B003,2,8.0,240,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00240.png,240
-Suturing_B003,2,10.0,300,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00300.png,300
-Suturing_B003,2,12.0,360,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00360.png,360
-Suturing_B003,2,14.0,420,G3,0,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00420.png,420
-Suturing_B003,2,16.0,480,G3,0,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00480.png,480
-Suturing_B003,2,18.0,540,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00540.png,540
-Suturing_B003,2,20.0,600,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00600.png,600
-Suturing_B003,2,22.0,660,G6,0,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00660.png,660
-Suturing_B003,2,24.0,720,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00720.png,720
-Suturing_B003,2,26.0,780,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00780.png,780
-Suturing_B003,2,28.0,840,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00840.png,840
-Suturing_B003,2,30.0,900,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00900.png,899
-Suturing_B003,2,32.0,960,G2,1,P2,Needle tip positioned for tissue puncture,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_00960.png,959
-Suturing_B003,2,34.0,1020,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01020.png,1019
-Suturing_B003,2,36.0,1080,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01080.png,1079
-Suturing_B003,2,38.0,1140,G3,1,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01140.png,1139
-Suturing_B003,2,40.0,1200,G3,1,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01200.png,1199
-Suturing_B003,2,42.0,1260,G6,1,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01260.png,1259
-Suturing_B003,2,44.0,1320,G6,1,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01320.png,1319
-Suturing_B003,2,46.0,1380,G6,1,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01380.png,1379
-Suturing_B003,2,48.0,1440,G4,2,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01440.png,1439
-Suturing_B003,2,50.0,1500,G4,2,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01500.png,1499
-Suturing_B003,2,52.0,1560,G2,2,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01560.png,1559
-Suturing_B003,2,54.0,1620,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01620.png,1619
-Suturing_B003,2,56.0,1680,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01680.png,1679
-Suturing_B003,2,58.0,1740,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01740.png,1739
-Suturing_B003,2,60.0,1800,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01800.png,1799
-Suturing_B003,2,62.0,1860,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01860.png,1859
-Suturing_B003,2,64.0,1920,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01920.png,1919
-Suturing_B003,2,66.0,1980,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_01980.png,1979
-Suturing_B003,2,68.0,2040,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02040.png,2039
-Suturing_B003,2,70.0,2100,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02100.png,2099
-Suturing_B003,2,72.0,2160,G6,2,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02160.png,2159
-Suturing_B003,2,74.0,2220,G4,3,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02220.png,2219
-Suturing_B003,2,76.0,2280,G4,3,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02280.png,2279
-Suturing_B003,2,78.0,2340,G4,3,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02340.png,2339
-Suturing_B003,2,80.0,2400,G2,3,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02400.png,2399
-Suturing_B003,2,82.0,2460,G3,3,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02460.png,2459
-Suturing_B003,2,84.0,2520,G3,3,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02520.png,2519
-Suturing_B003,2,86.0,2580,G3,3,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02580.png,2578
-Suturing_B003,2,88.0,2640,G3,3,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02640.png,2638
-Suturing_B003,2,90.0,2700,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02700.png,2698
-Suturing_B003,2,92.0,2760,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02760.png,2758
-Suturing_B003,2,94.0,2820,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02820.png,2818
-Suturing_B003,2,96.0,2880,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02880.png,2878
-Suturing_B003,2,98.0,2940,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_02940.png,2938
-Suturing_B003,2,100.0,3000,G6,3,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03000.png,2998
-Suturing_B003,2,102.0,3060,G6,3,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03060.png,3058
-Suturing_B003,2,104.0,3120,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03120.png,3118
-Suturing_B003,2,106.0,3180,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03180.png,3178
-Suturing_B003,2,108.0,3240,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03240.png,3238
-Suturing_B003,2,110.0,3300,G0_idle,4,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03300.png,3298
-Suturing_B003,2,112.0,3360,G0_idle,4,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03360.png,3358
-Suturing_B003,2,114.0,3420,G0_idle,4,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B003/Suturing_B003_c2_frame_03420.png,3418
+Suturing_B002,1,0.0,0,G0_idle,0,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00000.png,0
+Suturing_B002,1,2.0,60,G1,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00060.png,60
+Suturing_B002,1,4.0,120,G5,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00120.png,119
+Suturing_B002,1,6.0,180,G5,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00180.png,179
+Suturing_B002,1,8.0,240,G8,0,P1,Needle securely grasped by primary instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00240.png,239
+Suturing_B002,1,10.0,300,G8,0,P1,Needle securely grasped by primary instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00300.png,299
+Suturing_B002,1,12.0,360,G8,0,P1,Needle securely grasped by primary instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00360.png,358
+Suturing_B002,1,14.0,420,G8,0,P1,Needle reoriented / transferred,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00420.png,418
+Suturing_B002,1,16.0,480,G8,0,P1,Needle reoriented / transferred,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00480.png,478
+Suturing_B002,1,18.0,540,G8,0,P1,Needle reoriented / transferred,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00540.png,537
+Suturing_B002,1,20.0,600,G2,0,P2,Needle tip positioned for tissue puncture,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00600.png,597
+Suturing_B002,1,22.0,660,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00660.png,657
+Suturing_B002,1,24.0,720,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00720.png,716
+Suturing_B002,1,26.0,780,G3,0,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00780.png,776
+Suturing_B002,1,28.0,840,G3,0,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00840.png,836
+Suturing_B002,1,30.0,900,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00900.png,896
+Suturing_B002,1,32.0,960,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_00960.png,955
+Suturing_B002,1,34.0,1020,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01020.png,1015
+Suturing_B002,1,36.0,1080,G6,0,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01080.png,1075
+Suturing_B002,1,38.0,1140,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01140.png,1134
+Suturing_B002,1,40.0,1200,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01200.png,1194
+Suturing_B002,1,42.0,1260,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01260.png,1254
+Suturing_B002,1,44.0,1320,G2,1,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01320.png,1314
+Suturing_B002,1,46.0,1380,G2,1,P2,Needle tip positioned for tissue puncture,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01380.png,1373
+Suturing_B002,1,48.0,1440,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01440.png,1433
+Suturing_B002,1,50.0,1500,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01500.png,1493
+Suturing_B002,1,52.0,1560,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01560.png,1552
+Suturing_B002,1,54.0,1620,G3,1,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01620.png,1612
+Suturing_B002,1,56.0,1680,G3,1,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01680.png,1672
+Suturing_B002,1,58.0,1740,G6,1,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01740.png,1731
+Suturing_B002,1,60.0,1800,G6,1,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01800.png,1791
+Suturing_B002,1,62.0,1860,G6,1,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01860.png,1851
+Suturing_B002,1,64.0,1920,G4,2,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01920.png,1911
+Suturing_B002,1,66.0,1980,G4,2,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_01980.png,1970
+Suturing_B002,1,68.0,2040,G2,2,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02040.png,2030
+Suturing_B002,1,70.0,2100,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02100.png,2090
+Suturing_B002,1,72.0,2160,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02160.png,2149
+Suturing_B002,1,74.0,2220,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02220.png,2209
+Suturing_B002,1,76.0,2280,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02280.png,2269
+Suturing_B002,1,78.0,2340,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02340.png,2329
+Suturing_B002,1,80.0,2400,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02400.png,2388
+Suturing_B002,1,82.0,2460,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02460.png,2448
+Suturing_B002,1,84.0,2520,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02520.png,2508
+Suturing_B002,1,86.0,2580,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02580.png,2567
+Suturing_B002,1,88.0,2640,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02640.png,2627
+Suturing_B002,1,90.0,2700,G6,2,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02700.png,2687
+Suturing_B002,1,92.0,2760,G6,2,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02760.png,2746
+Suturing_B002,1,94.0,2820,G4,3,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02820.png,2806
+Suturing_B002,1,96.0,2880,G2,3,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02880.png,2866
+Suturing_B002,1,98.0,2940,G3,3,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_02940.png,2926
+Suturing_B002,1,100.0,3000,G3,3,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03000.png,2985
+Suturing_B002,1,102.0,3060,G3,3,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03060.png,3045
+Suturing_B002,1,104.0,3120,G3,3,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03120.png,3105
+Suturing_B002,1,106.0,3180,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03180.png,3164
+Suturing_B002,1,108.0,3240,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03240.png,3224
+Suturing_B002,1,110.0,3300,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03300.png,3284
+Suturing_B002,1,112.0,3360,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03360.png,3343
+Suturing_B002,1,114.0,3420,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c1_frame_03420.png,3403
+Suturing_B002,2,0.0,0,G0_idle,0,P0,Idle / initial setup,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00000.png,0
+Suturing_B002,2,2.0,60,G1,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00060.png,60
+Suturing_B002,2,4.0,120,G5,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00120.png,120
+Suturing_B002,2,6.0,180,G5,0,P0,Approaching or reaching for needle without firm grasp,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00180.png,179
+Suturing_B002,2,8.0,240,G8,0,P1,Needle securely grasped by primary instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00240.png,239
+Suturing_B002,2,10.0,300,G8,0,P1,Needle securely grasped by primary instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00300.png,299
+Suturing_B002,2,12.0,360,G8,0,P1,Needle securely grasped by primary instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00360.png,359
+Suturing_B002,2,14.0,420,G8,0,P1,Needle reoriented / transferred,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00420.png,418
+Suturing_B002,2,16.0,480,G8,0,P1,Needle reoriented / transferred,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00480.png,478
+Suturing_B002,2,18.0,540,G8,0,P1,Needle reoriented / transferred,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00540.png,538
+Suturing_B002,2,20.0,600,G2,0,P2,Needle tip positioned for tissue puncture,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00600.png,598
+Suturing_B002,2,22.0,660,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00660.png,657
+Suturing_B002,2,24.0,720,G3,0,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00720.png,717
+Suturing_B002,2,26.0,780,G3,0,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00780.png,777
+Suturing_B002,2,28.0,840,G3,0,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00840.png,837
+Suturing_B002,2,30.0,900,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00900.png,896
+Suturing_B002,2,32.0,960,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_00960.png,956
+Suturing_B002,2,34.0,1020,G6,0,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01020.png,1016
+Suturing_B002,2,36.0,1080,G6,0,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01080.png,1076
+Suturing_B002,2,38.0,1140,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01140.png,1135
+Suturing_B002,2,40.0,1200,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01200.png,1195
+Suturing_B002,2,42.0,1260,G4,1,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01260.png,1255
+Suturing_B002,2,44.0,1320,G2,1,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01320.png,1315
+Suturing_B002,2,46.0,1380,G2,1,P2,Needle tip positioned for tissue puncture,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01380.png,1374
+Suturing_B002,2,48.0,1440,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01440.png,1434
+Suturing_B002,2,50.0,1500,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01500.png,1494
+Suturing_B002,2,52.0,1560,G3,1,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01560.png,1554
+Suturing_B002,2,54.0,1620,G3,1,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01620.png,1613
+Suturing_B002,2,56.0,1680,G3,1,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01680.png,1673
+Suturing_B002,2,58.0,1740,G6,1,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01740.png,1733
+Suturing_B002,2,60.0,1800,G6,1,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01800.png,1793
+Suturing_B002,2,62.0,1860,G6,1,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01860.png,1852
+Suturing_B002,2,64.0,1920,G4,2,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01920.png,1912
+Suturing_B002,2,66.0,1980,G4,2,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_01980.png,1972
+Suturing_B002,2,68.0,2040,G2,2,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02040.png,2032
+Suturing_B002,2,70.0,2100,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02100.png,2091
+Suturing_B002,2,72.0,2160,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02160.png,2151
+Suturing_B002,2,74.0,2220,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02220.png,2211
+Suturing_B002,2,76.0,2280,G3,2,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02280.png,2271
+Suturing_B002,2,78.0,2340,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02340.png,2331
+Suturing_B002,2,80.0,2400,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02400.png,2390
+Suturing_B002,2,82.0,2460,G3,2,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02460.png,2450
+Suturing_B002,2,84.0,2520,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02520.png,2510
+Suturing_B002,2,86.0,2580,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02580.png,2570
+Suturing_B002,2,88.0,2640,G6,2,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02640.png,2629
+Suturing_B002,2,90.0,2700,G6,2,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02700.png,2689
+Suturing_B002,2,92.0,2760,G6,2,P7,"Suture pulled through, preparing for next pass",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02760.png,2749
+Suturing_B002,2,94.0,2820,G4,3,P5,Needle securely grasped by receiving instrument,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02820.png,2809
+Suturing_B002,2,96.0,2880,G2,3,P1,Needle securely grasped and moving toward tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02880.png,2868
+Suturing_B002,2,98.0,2940,G3,3,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_02940.png,2928
+Suturing_B002,2,100.0,3000,G3,3,P3,"Tissue successfully punctured, needle inside tissue",/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03000.png,2988
+Suturing_B002,2,102.0,3060,G3,3,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03060.png,3048
+Suturing_B002,2,104.0,3120,G3,3,P4,Needle tip emerged through exit side of tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03120.png,3107
+Suturing_B002,2,106.0,3180,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03180.png,3167
+Suturing_B002,2,108.0,3240,G6,3,P6,Needle completely extracted from tissue,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03240.png,3227
+Suturing_B002,2,110.0,3300,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03300.png,3287
+Suturing_B002,2,112.0,3360,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03360.png,3346
+Suturing_B002,2,114.0,3420,G11,3,P8,Knot tied and current pass completed,/Users/yuvatez/VLM/data/extracted_frames/Suturing_B002/Suturing_B002_c2_frame_03420.png,3406

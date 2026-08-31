@@ -16,6 +16,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "2.0",
+    "frame_id": "60",
+    "gesture": "G0_idle",
+    "completed_passes": "0",
+    "progress_state": "P0",
+    "notes": "Idle / initial setup",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_00060.png",
+    "kinematic_sample_index": "60",
+    "predicted_state": "P0",
+    "model_evidence": "Primary instrument jaws approaching needle without firm lock at frame 60 (brightness 102.5)."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "4.0",
     "frame_id": "120",
     "gesture": "G1",
@@ -26,6 +40,20 @@
     "kinematic_sample_index": "120",
     "predicted_state": "P0",
     "model_evidence": "Primary instrument jaws approaching needle without firm lock at frame 120 (brightness 103.8)."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "6.0",
+    "frame_id": "180",
+    "gesture": "G1",
+    "completed_passes": "0",
+    "progress_state": "P0",
+    "notes": "Approaching or reaching for needle without firm grasp",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_00180.png",
+    "kinematic_sample_index": "180",
+    "predicted_state": "P0",
+    "model_evidence": "Primary instrument jaws approaching needle without firm lock at frame 180 (brightness 102.8)."
   },
   {
     "trial_id": "Suturing_B001",
@@ -44,6 +72,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "10.0",
+    "frame_id": "300",
+    "gesture": "G5",
+    "completed_passes": "0",
+    "progress_state": "P0",
+    "notes": "Approaching or reaching for needle without firm grasp",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_00300.png",
+    "kinematic_sample_index": "300",
+    "predicted_state": "P0",
+    "model_evidence": "Primary instrument jaws approaching needle without firm lock at frame 300 (brightness 102.4)."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "12.0",
     "frame_id": "360",
     "gesture": "G5",
@@ -54,6 +96,20 @@
     "kinematic_sample_index": "360",
     "predicted_state": "P0",
     "model_evidence": "Primary instrument jaws approaching needle without firm lock at frame 360 (brightness 93.0)."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "14.0",
+    "frame_id": "420",
+    "gesture": "G8",
+    "completed_passes": "0",
+    "progress_state": "P1",
+    "notes": "Needle securely grasped by primary instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_00420.png",
+    "kinematic_sample_index": "420",
+    "predicted_state": "P1",
+    "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 420."
   },
   {
     "trial_id": "Suturing_B001",
@@ -72,6 +128,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "18.0",
+    "frame_id": "540",
+    "gesture": "G8",
+    "completed_passes": "0",
+    "progress_state": "P1",
+    "notes": "Needle reoriented / transferred",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_00540.png",
+    "kinematic_sample_index": "540",
+    "predicted_state": "P1",
+    "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 540."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "20.0",
     "frame_id": "600",
     "gesture": "G2",
@@ -82,6 +152,20 @@
     "kinematic_sample_index": "599",
     "predicted_state": "P1",
     "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 600."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "22.0",
+    "frame_id": "660",
+    "gesture": "G2",
+    "completed_passes": "0",
+    "progress_state": "P2",
+    "notes": "Needle tip positioned for tissue puncture",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_00660.png",
+    "kinematic_sample_index": "659",
+    "predicted_state": "P2",
+    "model_evidence": "Needle tip positioned at tissue entry surface boundary with puncture orientation at frame 660."
   },
   {
     "trial_id": "Suturing_B001",
@@ -100,6 +184,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "26.0",
+    "frame_id": "780",
+    "gesture": "G3",
+    "completed_passes": "0",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_00780.png",
+    "kinematic_sample_index": "779",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 780."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "28.0",
     "frame_id": "840",
     "gesture": "G3",
@@ -110,6 +208,20 @@
     "kinematic_sample_index": "839",
     "predicted_state": "P4",
     "model_evidence": "Needle tip emerged from distal tissue exit point at frame 840."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "30.0",
+    "frame_id": "900",
+    "gesture": "G3",
+    "completed_passes": "0",
+    "progress_state": "P4",
+    "notes": "Needle tip emerged through exit side of tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_00900.png",
+    "kinematic_sample_index": "899",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 900."
   },
   {
     "trial_id": "Suturing_B001",
@@ -128,6 +240,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "34.0",
+    "frame_id": "1020",
+    "gesture": "G8",
+    "completed_passes": "0",
+    "progress_state": "P1",
+    "notes": "Needle securely grasped by primary instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01020.png",
+    "kinematic_sample_index": "1019",
+    "predicted_state": "P1",
+    "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 1020."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "36.0",
     "frame_id": "1080",
     "gesture": "G8",
@@ -138,6 +264,20 @@
     "kinematic_sample_index": "1079",
     "predicted_state": "P1",
     "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 1080."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "38.0",
+    "frame_id": "1140",
+    "gesture": "G3",
+    "completed_passes": "0",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01140.png",
+    "kinematic_sample_index": "1139",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 1140."
   },
   {
     "trial_id": "Suturing_B001",
@@ -156,6 +296,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "42.0",
+    "frame_id": "1260",
+    "gesture": "G3",
+    "completed_passes": "0",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01260.png",
+    "kinematic_sample_index": "1259",
+    "predicted_state": "P3",
+    "model_evidence": "Visual evidence confirms needle tip crossed tissue surface boundary (edge density 0.030)."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "44.0",
     "frame_id": "1320",
     "gesture": "G3",
@@ -166,6 +320,20 @@
     "kinematic_sample_index": "1319",
     "predicted_state": "P4",
     "model_evidence": "Needle tip emerged from distal tissue exit point at frame 1320."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "46.0",
+    "frame_id": "1380",
+    "gesture": "G3",
+    "completed_passes": "0",
+    "progress_state": "P4",
+    "notes": "Needle tip emerged through exit side of tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01380.png",
+    "kinematic_sample_index": "1379",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 1380."
   },
   {
     "trial_id": "Suturing_B001",
@@ -184,6 +352,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "50.0",
+    "frame_id": "1500",
+    "gesture": "G8",
+    "completed_passes": "0",
+    "progress_state": "P1",
+    "notes": "Needle securely grasped by primary instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01500.png",
+    "kinematic_sample_index": "1499",
+    "predicted_state": "P1",
+    "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 1500."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "52.0",
     "frame_id": "1560",
     "gesture": "G8",
@@ -194,6 +376,20 @@
     "kinematic_sample_index": "1559",
     "predicted_state": "P1",
     "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 1560."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "54.0",
+    "frame_id": "1620",
+    "gesture": "G8",
+    "completed_passes": "0",
+    "progress_state": "P1",
+    "notes": "Needle reoriented / transferred",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01620.png",
+    "kinematic_sample_index": "1619",
+    "predicted_state": "P1",
+    "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 1620."
   },
   {
     "trial_id": "Suturing_B001",
@@ -212,6 +408,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "58.0",
+    "frame_id": "1740",
+    "gesture": "G2",
+    "completed_passes": "0",
+    "progress_state": "P1",
+    "notes": "Needle securely grasped and moving toward tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01740.png",
+    "kinematic_sample_index": "1738",
+    "predicted_state": "P2",
+    "model_evidence": "Needle tip positioned at tissue entry surface boundary with puncture orientation at frame 1740."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "60.0",
     "frame_id": "1800",
     "gesture": "G3",
@@ -222,6 +432,20 @@
     "kinematic_sample_index": "1798",
     "predicted_state": "P3",
     "model_evidence": "Visual evidence confirms needle tip crossed tissue surface boundary (edge density 0.034)."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "62.0",
+    "frame_id": "1860",
+    "gesture": "G3",
+    "completed_passes": "0",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01860.png",
+    "kinematic_sample_index": "1858",
+    "predicted_state": "P3",
+    "model_evidence": "Visual evidence confirms needle tip crossed tissue surface boundary (edge density 0.026)."
   },
   {
     "trial_id": "Suturing_B001",
@@ -240,6 +464,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "66.0",
+    "frame_id": "1980",
+    "gesture": "G3",
+    "completed_passes": "0",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_01980.png",
+    "kinematic_sample_index": "1978",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 1980."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "68.0",
     "frame_id": "2040",
     "gesture": "G3",
@@ -250,6 +488,20 @@
     "kinematic_sample_index": "2038",
     "predicted_state": "P4",
     "model_evidence": "Needle tip emerged from distal tissue exit point at frame 2040."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "70.0",
+    "frame_id": "2100",
+    "gesture": "G3",
+    "completed_passes": "0",
+    "progress_state": "P4",
+    "notes": "Needle tip emerged through exit side of tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_02100.png",
+    "kinematic_sample_index": "2098",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 2100."
   },
   {
     "trial_id": "Suturing_B001",
@@ -268,6 +520,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "74.0",
+    "frame_id": "2220",
+    "gesture": "G3",
+    "completed_passes": "0",
+    "progress_state": "P4",
+    "notes": "Needle tip emerged through exit side of tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_02220.png",
+    "kinematic_sample_index": "2218",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 2220."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "76.0",
     "frame_id": "2280",
     "gesture": "G3",
@@ -278,6 +544,20 @@
     "kinematic_sample_index": "2278",
     "predicted_state": "P4",
     "model_evidence": "Needle tip emerged from distal tissue exit point at frame 2280."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "78.0",
+    "frame_id": "2340",
+    "gesture": "G6",
+    "completed_passes": "0",
+    "progress_state": "P6",
+    "notes": "Needle completely extracted from tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_02340.png",
+    "kinematic_sample_index": "2338",
+    "predicted_state": "P7",
+    "model_evidence": "Needle handed off and reoriented for subsequent pass at frame 2340."
   },
   {
     "trial_id": "Suturing_B001",
@@ -296,6 +576,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "82.0",
+    "frame_id": "2460",
+    "gesture": "G6",
+    "completed_passes": "0",
+    "progress_state": "P7",
+    "notes": "Suture pulled through, preparing for next pass",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_02460.png",
+    "kinematic_sample_index": "2458",
+    "predicted_state": "P7",
+    "model_evidence": "Needle handed off and reoriented for subsequent pass at frame 2460."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "84.0",
     "frame_id": "2520",
     "gesture": "G4",
@@ -306,6 +600,20 @@
     "kinematic_sample_index": "2518",
     "predicted_state": "P5",
     "model_evidence": "Receiving instrument jaws securely clamped on exposed needle tip at frame 2520."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "86.0",
+    "frame_id": "2580",
+    "gesture": "G4",
+    "completed_passes": "1",
+    "progress_state": "P5",
+    "notes": "Needle securely grasped by receiving instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_02580.png",
+    "kinematic_sample_index": "2578",
+    "predicted_state": "P5",
+    "model_evidence": "Receiving instrument jaws securely clamped on exposed needle tip at frame 2580."
   },
   {
     "trial_id": "Suturing_B001",
@@ -324,6 +632,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "90.0",
+    "frame_id": "2700",
+    "gesture": "G2",
+    "completed_passes": "1",
+    "progress_state": "P1",
+    "notes": "Needle securely grasped and moving toward tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_02700.png",
+    "kinematic_sample_index": "2698",
+    "predicted_state": "P1",
+    "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 2700."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "92.0",
     "frame_id": "2760",
     "gesture": "G3",
@@ -334,6 +656,20 @@
     "kinematic_sample_index": "2758",
     "predicted_state": "P3",
     "model_evidence": "Visual evidence confirms needle tip crossed tissue surface boundary (edge density 0.026)."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "94.0",
+    "frame_id": "2820",
+    "gesture": "G3",
+    "completed_passes": "1",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_02820.png",
+    "kinematic_sample_index": "2817",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 2820."
   },
   {
     "trial_id": "Suturing_B001",
@@ -352,6 +688,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "98.0",
+    "frame_id": "2940",
+    "gesture": "G3",
+    "completed_passes": "1",
+    "progress_state": "P4",
+    "notes": "Needle tip emerged through exit side of tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_02940.png",
+    "kinematic_sample_index": "2937",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 2940."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "100.0",
     "frame_id": "3000",
     "gesture": "G6",
@@ -366,6 +716,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "102.0",
+    "frame_id": "3060",
+    "gesture": "G6",
+    "completed_passes": "1",
+    "progress_state": "P6",
+    "notes": "Needle completely extracted from tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03060.png",
+    "kinematic_sample_index": "3057",
+    "predicted_state": "P6",
+    "model_evidence": "Needle pulled completely clear of tissue wall at frame 3060."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "104.0",
     "frame_id": "3120",
     "gesture": "G6",
@@ -374,8 +738,22 @@
     "notes": "Suture pulled through, preparing for next pass",
     "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03120.png",
     "kinematic_sample_index": "3117",
-    "predicted_state": "P6",
-    "model_evidence": "Needle pulled completely clear of tissue wall at frame 3120."
+    "predicted_state": "P7",
+    "model_evidence": "Needle handed off and reoriented for subsequent pass at frame 3120."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "106.0",
+    "frame_id": "3180",
+    "gesture": "G4",
+    "completed_passes": "2",
+    "progress_state": "P5",
+    "notes": "Needle securely grasped by receiving instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03180.png",
+    "kinematic_sample_index": "3177",
+    "predicted_state": "P5",
+    "model_evidence": "Receiving instrument jaws securely clamped on exposed needle tip at frame 3180."
   },
   {
     "trial_id": "Suturing_B001",
@@ -394,6 +772,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "110.0",
+    "frame_id": "3300",
+    "gesture": "G4",
+    "completed_passes": "2",
+    "progress_state": "P5",
+    "notes": "Needle securely grasped by receiving instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03300.png",
+    "kinematic_sample_index": "3297",
+    "predicted_state": "P5",
+    "model_evidence": "Receiving instrument jaws securely clamped on exposed needle tip at frame 3300."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "112.0",
     "frame_id": "3360",
     "gesture": "G2",
@@ -404,6 +796,20 @@
     "kinematic_sample_index": "3357",
     "predicted_state": "P1",
     "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 3360."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "114.0",
+    "frame_id": "3420",
+    "gesture": "G2",
+    "completed_passes": "2",
+    "progress_state": "P1",
+    "notes": "Needle securely grasped and moving toward tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03420.png",
+    "kinematic_sample_index": "3417",
+    "predicted_state": "P1",
+    "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 3420."
   },
   {
     "trial_id": "Suturing_B001",
@@ -422,6 +828,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "118.0",
+    "frame_id": "3540",
+    "gesture": "G2",
+    "completed_passes": "2",
+    "progress_state": "P2",
+    "notes": "Needle tip positioned for tissue puncture",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03540.png",
+    "kinematic_sample_index": "3537",
+    "predicted_state": "P2",
+    "model_evidence": "Needle tip positioned at tissue entry surface boundary with puncture orientation at frame 3540."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "120.0",
     "frame_id": "3600",
     "gesture": "G2",
@@ -432,6 +852,20 @@
     "kinematic_sample_index": "3597",
     "predicted_state": "P1",
     "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 3600."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "122.0",
+    "frame_id": "3660",
+    "gesture": "G3",
+    "completed_passes": "2",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03660.png",
+    "kinematic_sample_index": "3657",
+    "predicted_state": "P3",
+    "model_evidence": "Visual evidence confirms needle tip crossed tissue surface boundary (edge density 0.027)."
   },
   {
     "trial_id": "Suturing_B001",
@@ -450,6 +884,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "126.0",
+    "frame_id": "3780",
+    "gesture": "G3",
+    "completed_passes": "2",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03780.png",
+    "kinematic_sample_index": "3777",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 3780."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "128.0",
     "frame_id": "3840",
     "gesture": "G3",
@@ -460,6 +908,20 @@
     "kinematic_sample_index": "3837",
     "predicted_state": "P4",
     "model_evidence": "Needle tip emerged from distal tissue exit point at frame 3840."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "130.0",
+    "frame_id": "3900",
+    "gesture": "G3",
+    "completed_passes": "2",
+    "progress_state": "P4",
+    "notes": "Needle tip emerged through exit side of tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_03900.png",
+    "kinematic_sample_index": "3897",
+    "predicted_state": "P3",
+    "model_evidence": "Visual evidence confirms needle tip crossed tissue surface boundary (edge density 0.032)."
   },
   {
     "trial_id": "Suturing_B001",
@@ -478,6 +940,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "134.0",
+    "frame_id": "4020",
+    "gesture": "G8",
+    "completed_passes": "2",
+    "progress_state": "P1",
+    "notes": "Needle securely grasped by primary instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04020.png",
+    "kinematic_sample_index": "4016",
+    "predicted_state": "P1",
+    "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 4020."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "136.0",
     "frame_id": "4080",
     "gesture": "G8",
@@ -488,6 +964,20 @@
     "kinematic_sample_index": "4076",
     "predicted_state": "P7",
     "model_evidence": "Needle handed off and reoriented for subsequent pass at frame 4080."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "138.0",
+    "frame_id": "4140",
+    "gesture": "G8",
+    "completed_passes": "2",
+    "progress_state": "P1",
+    "notes": "Needle securely grasped by primary instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04140.png",
+    "kinematic_sample_index": "4136",
+    "predicted_state": "P7",
+    "model_evidence": "Needle handed off and reoriented for subsequent pass at frame 4140."
   },
   {
     "trial_id": "Suturing_B001",
@@ -506,6 +996,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "142.0",
+    "frame_id": "4260",
+    "gesture": "G8",
+    "completed_passes": "2",
+    "progress_state": "P7",
+    "notes": "Needle reoriented / transferred",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04260.png",
+    "kinematic_sample_index": "4256",
+    "predicted_state": "P1",
+    "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 4260."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "144.0",
     "frame_id": "4320",
     "gesture": "G8",
@@ -516,6 +1020,20 @@
     "kinematic_sample_index": "4316",
     "predicted_state": "P1",
     "model_evidence": "Primary instrument jaws securely locked on needle shaft with rigid co-movement at frame 4320."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "146.0",
+    "frame_id": "4380",
+    "gesture": "G3",
+    "completed_passes": "2",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04380.png",
+    "kinematic_sample_index": "4376",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 4380."
   },
   {
     "trial_id": "Suturing_B001",
@@ -534,6 +1052,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "150.0",
+    "frame_id": "4500",
+    "gesture": "G3",
+    "completed_passes": "2",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04500.png",
+    "kinematic_sample_index": "4496",
+    "predicted_state": "P3",
+    "model_evidence": "Visual evidence confirms needle tip crossed tissue surface boundary (edge density 0.032)."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "152.0",
     "frame_id": "4560",
     "gesture": "G3",
@@ -544,6 +1076,20 @@
     "kinematic_sample_index": "4556",
     "predicted_state": "P3",
     "model_evidence": "Visual evidence confirms needle tip crossed tissue surface boundary (edge density 0.028)."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "154.0",
+    "frame_id": "4620",
+    "gesture": "G3",
+    "completed_passes": "2",
+    "progress_state": "P4",
+    "notes": "Needle tip emerged through exit side of tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04620.png",
+    "kinematic_sample_index": "4616",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 4620."
   },
   {
     "trial_id": "Suturing_B001",
@@ -562,6 +1108,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "158.0",
+    "frame_id": "4740",
+    "gesture": "G6",
+    "completed_passes": "2",
+    "progress_state": "P6",
+    "notes": "Needle completely extracted from tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04740.png",
+    "kinematic_sample_index": "4736",
+    "predicted_state": "P7",
+    "model_evidence": "Needle handed off and reoriented for subsequent pass at frame 4740."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "160.0",
     "frame_id": "4800",
     "gesture": "G6",
@@ -572,6 +1132,20 @@
     "kinematic_sample_index": "4796",
     "predicted_state": "P6",
     "model_evidence": "Needle pulled completely clear of tissue wall at frame 4800."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "162.0",
+    "frame_id": "4860",
+    "gesture": "G4",
+    "completed_passes": "3",
+    "progress_state": "P5",
+    "notes": "Needle securely grasped by receiving instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04860.png",
+    "kinematic_sample_index": "4856",
+    "predicted_state": "P5",
+    "model_evidence": "Receiving instrument jaws securely clamped on exposed needle tip at frame 4860."
   },
   {
     "trial_id": "Suturing_B001",
@@ -590,6 +1164,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "166.0",
+    "frame_id": "4980",
+    "gesture": "G4",
+    "completed_passes": "3",
+    "progress_state": "P5",
+    "notes": "Needle securely grasped by receiving instrument",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_04980.png",
+    "kinematic_sample_index": "4976",
+    "predicted_state": "P5",
+    "model_evidence": "Receiving instrument jaws securely clamped on exposed needle tip at frame 4980."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "168.0",
     "frame_id": "5040",
     "gesture": "G2",
@@ -600,6 +1188,20 @@
     "kinematic_sample_index": "5036",
     "predicted_state": "P2",
     "model_evidence": "Needle tip positioned at tissue entry surface boundary with puncture orientation at frame 5040."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "170.0",
+    "frame_id": "5100",
+    "gesture": "G3",
+    "completed_passes": "3",
+    "progress_state": "P3",
+    "notes": "Tissue successfully punctured, needle inside tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_05100.png",
+    "kinematic_sample_index": "5095",
+    "predicted_state": "P3",
+    "model_evidence": "Visual evidence confirms needle tip crossed tissue surface boundary (edge density 0.028)."
   },
   {
     "trial_id": "Suturing_B001",
@@ -618,6 +1220,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "174.0",
+    "frame_id": "5220",
+    "gesture": "G3",
+    "completed_passes": "3",
+    "progress_state": "P4",
+    "notes": "Needle tip emerged through exit side of tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_05220.png",
+    "kinematic_sample_index": "5215",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 5220."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "176.0",
     "frame_id": "5280",
     "gesture": "G3",
@@ -628,6 +1244,20 @@
     "kinematic_sample_index": "5275",
     "predicted_state": "P4",
     "model_evidence": "Needle tip emerged from distal tissue exit point at frame 5280."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "178.0",
+    "frame_id": "5340",
+    "gesture": "G3",
+    "completed_passes": "3",
+    "progress_state": "P4",
+    "notes": "Needle tip emerged through exit side of tissue",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_05340.png",
+    "kinematic_sample_index": "5335",
+    "predicted_state": "P4",
+    "model_evidence": "Needle tip emerged from distal tissue exit point at frame 5340."
   },
   {
     "trial_id": "Suturing_B001",
@@ -646,6 +1276,20 @@
   {
     "trial_id": "Suturing_B001",
     "capture": "1",
+    "time_sec": "182.0",
+    "frame_id": "5460",
+    "gesture": "G11",
+    "completed_passes": "3",
+    "progress_state": "P8",
+    "notes": "Knot tied and current pass completed",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_05460.png",
+    "kinematic_sample_index": "5455",
+    "predicted_state": "P8",
+    "model_evidence": "Suture loop pulled tight and pass completed at frame 5460."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
     "time_sec": "184.0",
     "frame_id": "5520",
     "gesture": "G11",
@@ -656,5 +1300,19 @@
     "kinematic_sample_index": "5515",
     "predicted_state": "P8",
     "model_evidence": "Suture loop pulled tight and pass completed at frame 5520."
+  },
+  {
+    "trial_id": "Suturing_B001",
+    "capture": "1",
+    "time_sec": "186.0",
+    "frame_id": "5580",
+    "gesture": "G11",
+    "completed_passes": "3",
+    "progress_state": "P8",
+    "notes": "Knot tied and current pass completed",
+    "image_path": "/Users/yuvatez/VLM/data/extracted_frames/Suturing_B001/Suturing_B001_c1_frame_05580.png",
+    "kinematic_sample_index": "5575",
+    "predicted_state": "P8",
+    "model_evidence": "Suture loop pulled tight and pass completed at frame 5580."
   }
 ]
